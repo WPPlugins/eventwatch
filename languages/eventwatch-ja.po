@@ -1,0 +1,1936 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: EventWatch Events 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/eventwatch\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Japanese\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-02T06:52:15+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language: \n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: eventwatch\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. Plugin Name of the plugin
+#: eventwatch.php
+msgid "EventWatch Events"
+msgstr "EventWatch Events"
+
+#. Plugin URI of the plugin
+#: eventwatch.php
+msgid "https://github.com/eventwatch/eventwatch-wordpress"
+msgstr "https://github.com/eventwatch/eventwatch-wordpress"
+
+#. Description of the plugin
+#: eventwatch.php
+msgid "Publish your events on your WordPress site and list them on EventWatch."
+msgstr "イベントを WordPress のサイトで公開し、EventWatch にも掲載できます。"
+
+#. Author of the plugin
+#: eventwatch.php
+#: includes/class-event-patterns.php:29
+msgid "EventWatch"
+msgstr "EventWatch"
+
+#: includes/class-admin-columns.php:82
+#: includes/class-import-list-table.php:62
+msgid "Event date"
+msgstr "開催日"
+
+#: includes/class-admin-columns.php:83
+#: templates/event-search-form.php:79
+#: build/blocks/event-list/index.js:1
+#: build/index.js:7
+msgid "Prefecture"
+msgstr "都道府県"
+
+#. translators: 1: the first date of the event, 2: the number of other dates.
+#: includes/class-admin-columns.php:255
+#, php-format
+msgid "%1$s (+%2$d more date)"
+msgid_plural "%1$s (+%2$d more dates)"
+msgstr[0] "%1$s（ほか %2$d 日程）"
+
+#: includes/class-admin-columns.php:269
+#: includes/class-event-ical.php:166
+#: includes/class-event-list.php:613
+msgid "Online"
+msgstr "オンライン"
+
+#. translators: 1: when the event starts, 2: the day the event ends.
+#: includes/class-event-dates.php:185
+#, php-format
+msgctxt "event date range"
+msgid "%1$s – %2$s"
+msgstr "%1$s〜%2$s"
+
+#. translators: PHP date format for the start of an event in the current year.
+#: includes/class-event-dates.php:201
+msgctxt "event start this year"
+msgid "D, M j, Y, g:i A"
+msgstr "n月j日(D) G:i"
+
+#. translators: PHP date format for the start of an event in another year.
+#: includes/class-event-dates.php:204
+msgctxt "event start in another year"
+msgid "D, M j, Y, g:i A"
+msgstr "Y年n月j日(D) G:i"
+
+#. translators: PHP date format for the last day of an event in the current year.
+#: includes/class-event-dates.php:217
+msgctxt "event end this year"
+msgid "D, M j, Y"
+msgstr "n月j日(D)"
+
+#. translators: PHP date format for the last day of an event in another year.
+#: includes/class-event-dates.php:220
+msgctxt "event end in another year"
+msgid "D, M j, Y"
+msgstr "Y年n月j日(D)"
+
+#: includes/class-event-list.php:139
+#: includes/class-event-search.php:228
+#: build/blocks/event-list/index.js:1
+msgid "No upcoming events yet."
+msgstr "予定しているイベントはまだありません。"
+
+#. translators: %d: the number of other dates of the event.
+#: includes/class-event-list.php:492
+#, php-format
+msgid "+%d more date"
+msgid_plural "+%d more dates"
+msgstr[0] "ほか %d 日程"
+
+#: includes/class-event-list.php:573
+msgid "Previous"
+msgstr "前へ"
+
+#: includes/class-event-list.php:574
+msgid "Next"
+msgstr "次へ"
+
+#: includes/class-event-list.php:578
+msgid "Pagination"
+msgstr "ページ送り"
+
+#: includes/class-event-list.php:618
+msgid "Venue to be announced"
+msgstr "場所未定"
+
+#: includes/class-event-meta.php:511
+msgid "Add at least one date before publishing this event."
+msgstr "公開する前に、日程を 1 つ以上入れてください。"
+
+#: includes/class-event-meta.php:520
+msgid "Enter both the venue name and the venue address, or leave both empty."
+msgstr "会場名と会場の住所は両方入れるか、両方空にしてください。"
+
+#: includes/class-event-meta.php:607
+msgid "One of the dates does not exist. Check the dates of this event."
+msgstr "存在しない日付があります。このイベントの日程を確かめてください。"
+
+#: includes/class-event-meta.php:613
+msgid "A date ends before it starts. Check the dates of this event."
+msgstr "開始より前に終わる日程があります。このイベントの日程を確かめてください。"
+
+#: includes/class-event-meta.php:625
+msgid "Two dates overlap or touch. Leave a gap between them, or combine them into one date."
+msgstr "重なっている、または続いている日程があります。間を空けるか、1 つの日程にまとめてください。"
+
+#: includes/class-event-options.php:31
+msgid "Competitions & contests"
+msgstr "大会・コンテスト"
+
+#: includes/class-event-options.php:32
+msgid "Performances & stage"
+msgstr "パフォーマンス・ステージ"
+
+#: includes/class-event-options.php:33
+msgid "Seminars & study groups"
+msgstr "セミナー・勉強会"
+
+#: includes/class-event-options.php:34
+msgid "Volunteering & charity"
+msgstr "ボランティア・チャリティ"
+
+#: includes/class-event-options.php:35
+msgid "Festivals & markets"
+msgstr "お祭り・マルシェ"
+
+#: includes/class-event-options.php:36
+msgid "Parties & meetups"
+msgstr "パーティ・交流会"
+
+#: includes/class-event-options.php:37
+msgid "Exhibitions & viewings"
+msgstr "展覧・鑑賞会"
+
+#: includes/class-event-options.php:38
+msgid "Hands-on & play"
+msgstr "体験・遊び"
+
+#: includes/class-event-options.php:39
+msgid "Other"
+msgstr "その他"
+
+#: includes/class-event-options.php:50
+msgid "Hokkaido"
+msgstr "北海道"
+
+#: includes/class-event-options.php:51
+msgid "Aomori"
+msgstr "青森県"
+
+#: includes/class-event-options.php:52
+msgid "Iwate"
+msgstr "岩手県"
+
+#: includes/class-event-options.php:53
+msgid "Miyagi"
+msgstr "宮城県"
+
+#: includes/class-event-options.php:54
+msgid "Akita"
+msgstr "秋田県"
+
+#: includes/class-event-options.php:55
+msgid "Yamagata"
+msgstr "山形県"
+
+#: includes/class-event-options.php:56
+msgid "Fukushima"
+msgstr "福島県"
+
+#: includes/class-event-options.php:57
+msgid "Ibaraki"
+msgstr "茨城県"
+
+#: includes/class-event-options.php:58
+msgid "Tochigi"
+msgstr "栃木県"
+
+#: includes/class-event-options.php:59
+msgid "Gunma"
+msgstr "群馬県"
+
+#: includes/class-event-options.php:60
+msgid "Saitama"
+msgstr "埼玉県"
+
+#: includes/class-event-options.php:61
+msgid "Chiba"
+msgstr "千葉県"
+
+#: includes/class-event-options.php:62
+msgid "Tokyo"
+msgstr "東京都"
+
+#: includes/class-event-options.php:63
+msgid "Kanagawa"
+msgstr "神奈川県"
+
+#: includes/class-event-options.php:64
+msgid "Niigata"
+msgstr "新潟県"
+
+#: includes/class-event-options.php:65
+msgid "Toyama"
+msgstr "富山県"
+
+#: includes/class-event-options.php:66
+msgid "Ishikawa"
+msgstr "石川県"
+
+#: includes/class-event-options.php:67
+msgid "Fukui"
+msgstr "福井県"
+
+#: includes/class-event-options.php:68
+msgid "Yamanashi"
+msgstr "山梨県"
+
+#: includes/class-event-options.php:69
+msgid "Nagano"
+msgstr "長野県"
+
+#: includes/class-event-options.php:70
+msgid "Gifu"
+msgstr "岐阜県"
+
+#: includes/class-event-options.php:71
+msgid "Shizuoka"
+msgstr "静岡県"
+
+#: includes/class-event-options.php:72
+msgid "Aichi"
+msgstr "愛知県"
+
+#: includes/class-event-options.php:73
+msgid "Mie"
+msgstr "三重県"
+
+#: includes/class-event-options.php:74
+msgid "Shiga"
+msgstr "滋賀県"
+
+#: includes/class-event-options.php:75
+msgid "Kyoto"
+msgstr "京都府"
+
+#: includes/class-event-options.php:76
+msgid "Osaka"
+msgstr "大阪府"
+
+#: includes/class-event-options.php:77
+msgid "Hyogo"
+msgstr "兵庫県"
+
+#: includes/class-event-options.php:78
+msgid "Nara"
+msgstr "奈良県"
+
+#: includes/class-event-options.php:79
+msgid "Wakayama"
+msgstr "和歌山県"
+
+#: includes/class-event-options.php:80
+msgid "Tottori"
+msgstr "鳥取県"
+
+#: includes/class-event-options.php:81
+msgid "Shimane"
+msgstr "島根県"
+
+#: includes/class-event-options.php:82
+msgid "Okayama"
+msgstr "岡山県"
+
+#: includes/class-event-options.php:83
+msgid "Hiroshima"
+msgstr "広島県"
+
+#: includes/class-event-options.php:84
+msgid "Yamaguchi"
+msgstr "山口県"
+
+#: includes/class-event-options.php:85
+msgid "Tokushima"
+msgstr "徳島県"
+
+#: includes/class-event-options.php:86
+msgid "Kagawa"
+msgstr "香川県"
+
+#: includes/class-event-options.php:87
+msgid "Ehime"
+msgstr "愛媛県"
+
+#: includes/class-event-options.php:88
+msgid "Kochi"
+msgstr "高知県"
+
+#: includes/class-event-options.php:89
+msgid "Fukuoka"
+msgstr "福岡県"
+
+#: includes/class-event-options.php:90
+msgid "Saga"
+msgstr "佐賀県"
+
+#: includes/class-event-options.php:91
+msgid "Nagasaki"
+msgstr "長崎県"
+
+#: includes/class-event-options.php:92
+msgid "Kumamoto"
+msgstr "熊本県"
+
+#: includes/class-event-options.php:93
+msgid "Oita"
+msgstr "大分県"
+
+#: includes/class-event-options.php:94
+msgid "Miyazaki"
+msgstr "宮崎県"
+
+#: includes/class-event-options.php:95
+msgid "Kagoshima"
+msgstr "鹿児島県"
+
+#: includes/class-event-options.php:96
+msgid "Okinawa"
+msgstr "沖縄県"
+
+#: includes/class-post-type.php:58
+#: includes/class-settings.php:249
+msgid "Events"
+msgstr "イベント"
+
+#: includes/class-post-type.php:59
+msgid "Event"
+msgstr "イベント"
+
+#: includes/class-post-type.php:60
+msgid "Add New Event"
+msgstr "イベントを追加"
+
+#: includes/class-post-type.php:61
+msgid "Edit Event"
+msgstr "イベントを編集"
+
+#: includes/class-post-type.php:62
+msgid "New Event"
+msgstr "新しいイベント"
+
+#: includes/class-post-type.php:63
+msgid "View Event"
+msgstr "イベントを表示"
+
+#: includes/class-post-type.php:64
+msgid "View Events"
+msgstr "イベントを表示"
+
+#: includes/class-post-type.php:65
+msgid "Search Events"
+msgstr "イベントを検索"
+
+#: includes/class-post-type.php:66
+msgid "No events found."
+msgstr "イベントが見つかりませんでした。"
+
+#: includes/class-post-type.php:67
+msgid "No events found in Trash."
+msgstr "ゴミ箱にイベントはありません。"
+
+#: includes/class-post-type.php:68
+msgid "All Events"
+msgstr "イベント一覧"
+
+#: includes/class-post-type.php:69
+msgid "Event published."
+msgstr "イベントを公開しました。"
+
+#: includes/class-post-type.php:70
+msgid "Event scheduled."
+msgstr "イベントの公開を予約しました。"
+
+#: includes/class-post-type.php:71
+msgid "Event updated."
+msgstr "イベントを更新しました。"
+
+#: includes/class-post-type.php:72
+msgid "Event reverted to draft."
+msgstr "イベントを下書きに戻しました。"
+
+#: includes/class-post-type.php:112
+msgid "Event Categories"
+msgstr "イベントカテゴリー"
+
+#: includes/class-post-type.php:113
+msgid "Event Category"
+msgstr "イベントカテゴリー"
+
+#: includes/class-post-type.php:127
+msgid "Event Tags"
+msgstr "イベントタグ"
+
+#: includes/class-post-type.php:128
+msgid "Event Tag"
+msgstr "イベントタグ"
+
+#: templates/event-search-form.php:71
+#: templates/event-search-form.php:82
+#: build/blocks/event-list/index.js:1
+msgid "All"
+msgstr "すべて"
+
+#: build/blocks/event-list/index.js:1
+#: build/blocks/event-search/index.js:1
+#: build/blocks/past-events/index.js:1
+msgid "Display"
+msgstr "表示"
+
+#: build/blocks/event-list/index.js:1
+#: build/blocks/event-search/index.js:1
+#: build/blocks/past-events/index.js:1
+msgid "Layout"
+msgstr "表示形式"
+
+#: build/blocks/event-list/index.js:1
+#: build/blocks/event-search/index.js:1
+#: build/blocks/past-events/index.js:1
+msgid "Cards"
+msgstr "カード"
+
+#: build/blocks/event-list/index.js:1
+#: build/blocks/event-search/index.js:1
+#: build/blocks/past-events/index.js:1
+msgid "List"
+msgstr "リスト"
+
+#: build/blocks/event-list/index.js:1
+#: build/blocks/event-search/index.js:1
+#: build/blocks/past-events/index.js:1
+msgid "Events per page"
+msgstr "1 ページの件数"
+
+#: build/blocks/event-list/index.js:1
+msgid "Order"
+msgstr "並び"
+
+#: build/blocks/event-list/index.js:1
+msgid "Soonest first"
+msgstr "開催が近い順"
+
+#: build/blocks/event-list/index.js:1
+msgid "Latest first"
+msgstr "開催が遠い順"
+
+#: build/blocks/event-list/index.js:1
+#: build/blocks/past-events/index.js:1
+msgid "Text when there are no events"
+msgstr "0 件のときの文"
+
+#: build/blocks/event-list/index.js:1
+msgid "Filters"
+msgstr "絞り込み"
+
+#: templates/event-search-form.php:68
+#: build/blocks/event-list/index.js:1
+msgid "Category"
+msgstr "カテゴリ"
+
+#: build/blocks/event-list/index.js:1
+msgid "Tag"
+msgstr "タグ"
+
+#: templates/event-search-form.php:55
+#: build/blocks/event-list/index.js:1
+msgid "From"
+msgstr "期間の始まり"
+
+#: templates/event-search-form.php:63
+#: build/blocks/event-list/index.js:1
+msgid "To"
+msgstr "期間の終わり"
+
+#. translators: %d: the position of the date in the list.
+#: build/index.js:2
+#, js-format
+msgid "Date %d"
+msgstr "日程 %d"
+
+#. translators: %d: the position of the date in the list.
+#: build/index.js:3
+#, js-format
+msgid "Remove this date (Date %d)"
+msgstr "この日程を消す（日程 %d）"
+
+#: build/index.js:3
+msgid "Remove this date"
+msgstr "この日程を消す"
+
+#: build/index.js:3
+msgid "Start"
+msgstr "開始"
+
+#. translators: %d: the position of the date in the list.
+#: build/index.js:4
+#, js-format
+msgid "Date %d: start date"
+msgstr "日程 %d：開始の日付"
+
+#. translators: %d: the position of the date in the list.
+#: build/index.js:5
+#, js-format
+msgid "Date %d: start time"
+msgstr "日程 %d：開始の時刻"
+
+#: build/index.js:5
+msgid "End"
+msgstr "終了"
+
+#. translators: %d: the position of the date in the list.
+#: build/index.js:6
+#, js-format
+msgid "Date %d: end date"
+msgstr "日程 %d：終了の日付"
+
+#. translators: %d: the position of the date in the list.
+#: build/index.js:7
+#, js-format
+msgid "Date %d: end time"
+msgstr "日程 %d：終了の時刻"
+
+#: build/index.js:7
+msgid "Enter both the start date and the start time."
+msgstr "開始の日付と時刻を両方入れてください。"
+
+#: build/index.js:7
+msgid "Enter both the end date and the end time, or leave both empty."
+msgstr "終了の日付と時刻は両方入れるか、両方空にしてください。"
+
+#: build/index.js:7
+msgid "This date does not exist."
+msgstr "この日付は存在しません。"
+
+#: build/index.js:7
+msgid "The end can’t be before the start."
+msgstr "終了は開始より後にしてください。"
+
+#: build/index.js:7
+msgid "This date overlaps or touches another date. Leave a gap between them."
+msgstr "ほかの日程と重なっている、または続いています。間を空けてください。"
+
+#: build/index.js:7
+msgid "Dates"
+msgstr "日程"
+
+#: build/index.js:7
+msgid "Add a date"
+msgstr "日程を足す"
+
+#: build/index.js:7
+msgid "Venue name"
+msgstr "会場名"
+
+#: build/index.js:7
+msgid "Enter the venue name too, or clear the address."
+msgstr "会場名も入れるか、住所を消してください。"
+
+#: build/index.js:7
+msgid "Venue address"
+msgstr "会場の住所"
+
+#: build/index.js:7
+msgid "Enter the venue address too, or clear the venue name."
+msgstr "会場の住所も入れるか、会場名を消してください。"
+
+#: build/index.js:7
+msgid "Held online"
+msgstr "オンラインで開催する"
+
+#: build/index.js:7
+msgid "When on, “Online” is shown instead of the venue name."
+msgstr "オンにすると、会場名の代わりに「オンライン」と出します。"
+
+#: build/index.js:7
+msgid "Select a prefecture"
+msgstr "選んでください"
+
+#: build/index.js:7
+msgid "EventWatch category"
+msgstr "EventWatch のカテゴリ"
+
+#: build/index.js:7
+msgid "Required to send to EventWatch. This is separate from your site’s categories."
+msgstr "EventWatch に送るときは必須です。サイトのカテゴリーとは別に選びます。"
+
+#: build/index.js:7
+msgid "Select a category"
+msgstr "選んでください"
+
+#: build/index.js:7
+msgid "Notes on dates"
+msgstr "日程の補足"
+
+#. translators: 1: the number of characters entered, 2: the limit.
+#: build/index.js:8
+#, js-format
+msgid "%1$d / %2$d characters"
+msgstr "%1$d / %2$d 字"
+
+#: build/index.js:8
+msgid "Separate official page (optional)"
+msgstr "別の公式ページ（任意）"
+
+#: build/index.js:8
+msgid "Enter a URL that starts with https:// or http://."
+msgstr "https:// か http:// で始まる URL を入れてください。"
+
+#: build/index.js:8
+msgid "When empty, this event’s page is sent to EventWatch as the official page."
+msgstr "空のときは、このイベントのページを EventWatch に公式ページとして送ります。"
+
+#: build/index.js:8
+msgid "Saving is paused. Open “Event details” and fix the errors."
+msgstr "保存を止めています。「イベントの情報」を開いて、誤りを直してください。"
+
+#: build/index.js:8
+msgid "Event details"
+msgstr "イベントの情報"
+
+#: build/blocks/event-list/block.json
+msgctxt "block title"
+msgid "Event List"
+msgstr "イベント一覧"
+
+#: build/blocks/event-list/block.json
+msgctxt "block description"
+msgid "Show the upcoming events of your site. The list follows your theme's colors and fonts."
+msgstr "サイトの開催予定のイベントを一覧で出します。色と書体はテーマに合わせます。"
+
+#: build/blocks/event-actions/block.json
+#: build/blocks/event-field/block.json
+#: build/blocks/event-list/block.json
+#: build/blocks/event-search/block.json
+#: build/blocks/past-events/block.json
+msgctxt "block keyword"
+msgid "event"
+msgstr "イベント"
+
+#: build/blocks/event-actions/block.json
+#: build/blocks/event-field/block.json
+#: build/blocks/event-list/block.json
+msgctxt "block keyword"
+msgid "calendar"
+msgstr "カレンダー"
+
+#: templates/event-row.php:29
+msgctxt "separator between the venue and the category"
+msgid " · "
+msgstr "・"
+
+#. translators: %s: the number of events found.
+#: includes/class-event-search.php:213
+#, php-format
+msgid "%s event"
+msgid_plural "%s events"
+msgstr[0] "%s 件のイベント"
+
+#: includes/class-event-search.php:231
+msgid "No events match your search."
+msgstr "条件に合うイベントは見つかりませんでした。"
+
+#: includes/class-event-search.php:232
+msgid "Try a shorter keyword, or remove the date or category filter."
+msgstr "キーワードを短くするか、期間やカテゴリの指定を外してみてください。"
+
+#: includes/class-event-search.php:233
+#: templates/event-search-form.php:91
+msgid "Clear filters"
+msgstr "条件をクリア"
+
+#: templates/event-search-form.php:27
+msgid "Search events"
+msgstr "イベントの検索"
+
+#: templates/event-search-form.php:36
+msgid "Keyword"
+msgstr "キーワード"
+
+#: templates/event-search-form.php:43
+msgid "Event or venue name"
+msgstr "イベント名や会場名"
+
+#: templates/event-search-form.php:90
+msgid "Search"
+msgstr "検索する"
+
+#: build/blocks/event-search/block.json
+msgctxt "block title"
+msgid "Event Search"
+msgstr "イベントの検索"
+
+#: build/blocks/event-search/block.json
+msgctxt "block description"
+msgid "Let visitors search your upcoming events by keyword, dates, category, and prefecture."
+msgstr "開催予定のイベントを、キーワード・期間・カテゴリ・都道府県で探せるようにします。"
+
+#: build/blocks/event-search/block.json
+msgctxt "block keyword"
+msgid "search"
+msgstr "検索"
+
+#: build/blocks/event-search/block.json
+msgctxt "block keyword"
+msgid "filter"
+msgstr "絞り込み"
+
+#: templates/event-search-form.php:48
+msgctxt "search period"
+msgid "Dates"
+msgstr "期間"
+
+#: templates/event-search-form.php:57
+msgctxt "between the search dates"
+msgid "–"
+msgstr "〜"
+
+#: includes/class-event-list.php:130
+#: build/blocks/past-events/index.js:1
+msgid "No past events yet."
+msgstr "終了したイベントはまだありません。"
+
+#: includes/class-event-list.php:134
+msgid "No events this month."
+msgstr "今月のイベントはありません。"
+
+#: includes/class-event-list.php:137
+msgid "No events in the next 30 days."
+msgstr "30 日以内のイベントはありません。"
+
+#: includes/class-event-patterns.php:33
+msgid "Past events"
+msgstr "終了したイベント"
+
+#: includes/class-event-patterns.php:34
+msgid "Events that have ended, newest first."
+msgstr "終わったイベントを、新しい順に並べています。"
+
+#: includes/class-event-patterns.php:41
+#: build/blocks/event-list/index.js:1
+msgid "Events This Month"
+msgstr "今月のイベント"
+
+#: includes/class-event-patterns.php:44
+msgid "Events this month"
+msgstr "今月のイベント"
+
+#: includes/class-event-patterns.php:51
+#: build/blocks/event-list/index.js:1
+msgid "Coming Soon"
+msgstr "近日のイベント"
+
+#: includes/class-event-patterns.php:54
+msgctxt "heading of the next events"
+msgid "Coming soon"
+msgstr "近日のイベント"
+
+#: includes/class-event-patterns.php:64
+msgid "Past Events"
+msgstr "終了したイベント"
+
+#: includes/class-event-patterns.php:69
+msgid "Upcoming and Past Events"
+msgstr "開催予定と終了したイベント"
+
+#: includes/class-event-patterns.php:72
+msgid "Upcoming events"
+msgstr "開催予定のイベント"
+
+#: includes/class-event-detail.php:427
+#: templates/event-card.php:21
+#: templates/event-row.php:22
+msgctxt "label on an event that has ended"
+msgid "Ended"
+msgstr "終了"
+
+#: build/blocks/event-list/index.js:1
+msgid "Period"
+msgstr "期間"
+
+#: build/blocks/event-list/index.js:1
+msgid "Any dates"
+msgstr "指定なし"
+
+#: build/blocks/event-list/index.js:1
+msgid "This month"
+msgstr "今月"
+
+#: build/blocks/event-list/index.js:1
+msgid "Next 30 days"
+msgstr "今日から 30 日"
+
+#: build/blocks/event-list/index.js:1
+msgid "Show the events of this month that have not ended."
+msgstr "今月のイベントのうち、まだ終わっていないものを出します。"
+
+#: build/blocks/event-list/index.js:1
+msgid "Show the next events within 30 days."
+msgstr "30 日以内のイベントを出します。"
+
+#: build/blocks/past-events/index.js:1
+msgid "How far back"
+msgstr "さかのぼる範囲"
+
+#: build/blocks/past-events/index.js:1
+msgid "3 months"
+msgstr "3 か月"
+
+#: build/blocks/past-events/index.js:1
+msgid "6 months"
+msgstr "6 か月"
+
+#: build/blocks/past-events/index.js:1
+msgid "1 year"
+msgstr "1 年"
+
+#: build/blocks/past-events/index.js:1
+msgid "2 years"
+msgstr "2 年"
+
+#: build/blocks/past-events/index.js:1
+msgid "All past events"
+msgstr "すべて"
+
+#: build/blocks/past-events/block.json
+msgctxt "block title"
+msgid "Past Events"
+msgstr "終了したイベント"
+
+#: build/blocks/past-events/block.json
+msgctxt "block description"
+msgid "Show the events of your site that have ended, newest first."
+msgstr "サイトの終わったイベントを、新しい順に出します。"
+
+#: build/blocks/past-events/block.json
+msgctxt "block keyword"
+msgid "past"
+msgstr "過去"
+
+#: build/blocks/past-events/block.json
+msgctxt "block keyword"
+msgid "archive"
+msgstr "アーカイブ"
+
+#: includes/class-event-detail.php:298
+msgid "Event actions"
+msgstr "このイベントの操作"
+
+#: includes/class-event-detail.php:90
+msgid "Single Event"
+msgstr "イベントの詳細"
+
+#: includes/class-event-detail.php:91
+msgid "Displays a single event."
+msgstr "1 件のイベントを表示します。"
+
+#: includes/class-event-detail.php:325
+msgid "Organizer"
+msgstr "主催"
+
+#: includes/class-event-detail.php:362
+msgid " (opens in a new tab)"
+msgstr "（新しいタブで開きます）"
+
+#: includes/class-event-detail.php:391
+#: build/blocks/event-field/index.js:1
+msgid "Back to events"
+msgstr "イベント一覧へ戻る"
+
+#: includes/class-event-detail.php:435
+msgid "Date & time"
+msgstr "日時"
+
+#: includes/class-event-detail.php:448
+msgid "See the description and the official page for how to join."
+msgstr "参加の方法は、本文と公式ページをご覧ください。"
+
+#: includes/class-event-detail.php:456
+msgid "Venue"
+msgstr "会場"
+
+#. translators: %s: the venue name or address.
+#: includes/class-event-detail.php:502
+#, php-format
+msgid "Venue map: %s"
+msgstr "会場の地図：%s"
+
+#: includes/class-event-detail.php:508
+msgid "Open in Google Maps"
+msgstr "Google マップで開く"
+
+#: includes/class-event-detail.php:518
+msgid "Open in OpenStreetMap"
+msgstr "OpenStreetMap で開く"
+
+#: includes/class-event-detail.php:580
+msgid "Download iCal (.ics)"
+msgstr "iCal（.ics）をダウンロード"
+
+#: includes/class-event-detail.php:583
+msgid "Google Calendar"
+msgstr "Google カレンダー"
+
+#: includes/class-event-detail.php:597
+#: includes/class-event-detail.php:598
+#: build/blocks/event-field/index.js:1
+msgid "Add to calendar"
+msgstr "カレンダーに追加"
+
+#: includes/class-event-detail.php:652
+#: build/blocks/event-field/index.js:1
+msgctxt "mark an event you are interested in"
+msgid "Save"
+msgstr "気になる"
+
+#: includes/class-event-detail.php:656
+msgid "Get a reminder in the app"
+msgstr "開催前にアプリでお知らせします"
+
+#: includes/class-event-detail.php:657
+msgid "Close"
+msgstr "閉じる"
+
+#: includes/class-event-detail.php:659
+msgid "Save this event in the EventWatch app, and we’ll send you a notification before it starts so you don’t forget."
+msgstr "EventWatch のアプリで気になるに入れると、行きたいイベントを忘れないよう、開催前に通知でお知らせします。"
+
+#: includes/class-event-detail.php:660
+msgid "Open in app"
+msgstr "アプリで開く"
+
+#: includes/class-event-detail.php:662
+msgid "Don’t have the app? Get it here."
+msgstr "アプリを入れていないときは、ここから入手できます。"
+
+#: includes/class-event-detail.php:663
+msgid "Get it on the App Store"
+msgstr "App Store で入手"
+
+#: includes/class-event-detail.php:663
+msgid "Get it on Google Play"
+msgstr "Google Play で入手"
+
+#: includes/class-event-detail.php:682
+msgid "Share on X"
+msgstr "X で共有"
+
+#: includes/class-event-detail.php:692
+msgid "Send on LINE"
+msgstr "LINE で送る"
+
+#: includes/class-event-detail.php:696
+msgid "Share on Facebook"
+msgstr "Facebook で共有"
+
+#: includes/class-event-detail.php:704
+msgid "Copy link"
+msgstr "リンクをコピー"
+
+#: includes/class-event-detail.php:720
+msgid "Link copied"
+msgstr "リンクをコピーしました"
+
+#: includes/class-event-detail.php:721
+msgid "The link could not be copied."
+msgstr "リンクをコピーできませんでした。"
+
+#: includes/class-event-detail.php:725
+#: includes/class-event-detail.php:726
+#: build/blocks/event-field/index.js:1
+msgid "Share"
+msgstr "共有"
+
+#: includes/class-event-detail.php:747
+#: build/blocks/event-field/index.js:1
+msgid "Visit official page"
+msgstr "公式ページを見る"
+
+#: includes/class-event-permalink.php:84
+msgid "Use only lowercase letters, numbers, and hyphens for the URL prefix."
+msgstr "URL の接頭辞には、半角の小文字・数字・ハイフンだけを使えます。"
+
+#: includes/class-event-permalink.php:86
+msgid "WordPress uses this word in its own URLs. Choose another URL prefix."
+msgstr "この語は WordPress が URL で使っています。別の接頭辞を選んでください。"
+
+#: includes/class-settings.php:154
+msgid "The Google Maps API key can contain only letters, numbers, hyphens, and underscores."
+msgstr "Google Maps の API キーに使えるのは、半角の英数字・ハイフン・アンダースコアだけです。"
+
+#: includes/class-settings.php:219
+msgid "Event pages"
+msgstr "イベントのページ"
+
+#: includes/class-settings.php:223
+msgid "URL prefix"
+msgstr "URL の接頭辞"
+
+#: includes/class-settings.php:231
+msgid "Event list page"
+msgstr "イベント一覧のページ"
+
+#: includes/class-settings.php:239
+msgid "Google Maps API key (optional)"
+msgstr "Google Maps の API キー（任意）"
+
+#: includes/class-settings.php:594
+msgid "Lowercase letters, numbers, and hyphens. When you change it, the old URLs redirect to the new ones."
+msgstr "半角の小文字・数字・ハイフンで入れます。変えると、旧い URL は新しい URL へ転送されます。"
+
+#: includes/class-settings.php:599
+msgid "This has no effect while your permalinks use the Plain setting."
+msgstr "パーマリンクの設定が「基本」の間は効きません。"
+
+#: includes/class-settings.php:615
+msgid "— Not set —"
+msgstr "— 選ばない —"
+
+#: includes/class-settings.php:621
+msgid "The “Back to events” link on event pages goes here. The link is hidden until you choose a page."
+msgstr "イベントのページの「イベント一覧へ戻る」の行き先です。選ぶまでリンクは出ません。"
+
+#: includes/class-settings.php:376
+#: includes/class-settings.php:635
+msgid "Not set"
+msgstr "まだ入れていません"
+
+#: includes/class-settings.php:639
+msgid "When set, a venue map is embedded on event detail pages. When empty, only map links are shown."
+msgstr "入れると、イベントの詳細に会場の地図を埋め込みます。空のときは地図のリンクだけを出します。"
+
+#: includes/class-settings.php:640
+msgid "Embedding a map makes visitors’ browsers load the map from Google. The key appears in the page HTML, so restrict it to your site’s domain with an HTTP referrer restriction."
+msgstr "地図を埋め込むと、閲覧者のブラウザーが Google から地図を読み込みます。キーはページの HTML に出るので、HTTP リファラーの制限でサイトのドメインに絞ってください。"
+
+#: includes/class-settings.php:641
+msgid "Create the key in Google Cloud (with the Maps Embed API enabled). As the site owner, you’re responsible for reviewing Google’s terms and pricing. This key is not sent to EventWatch."
+msgstr "キーは Google Cloud で作ります（Maps Embed API を有効にしたキー）。Google の利用規約と料金は、サイトのオーナーの責任で確かめてください。このキーは EventWatch には送りません。"
+
+#: includes/class-settings.php:650
+msgid "How to get an API key (Google)"
+msgstr "API キーの取り方（Google）"
+
+#: build/blocks/event-field/index.js:1
+msgid "Event category"
+msgstr "イベントのカテゴリ"
+
+#: build/blocks/event-field/index.js:1
+msgid "Event date & time"
+msgstr "イベントの日時"
+
+#: build/blocks/event-field/index.js:1
+msgid "Event venue"
+msgstr "イベントの会場"
+
+#: build/blocks/event-field/index.js:1
+msgid "Event organizer"
+msgstr "イベントの主催"
+
+#: build/blocks/event-field/index.js:1
+msgid "Event map"
+msgstr "イベントの地図"
+
+#: build/blocks/event-actions/block.json
+msgctxt "block title"
+msgid "Event Actions"
+msgstr "イベントの操作"
+
+#: build/blocks/event-actions/block.json
+msgctxt "block description"
+msgid "A row of event actions: add to calendar, save, and share."
+msgstr "イベントの操作の列です（カレンダーに追加・気になる・共有）。"
+
+#: build/blocks/event-actions/block.json
+#: build/blocks/event-field/block.json
+msgctxt "block keyword"
+msgid "share"
+msgstr "共有"
+
+#: build/blocks/event-field/block.json
+msgctxt "block title"
+msgid "Event Detail"
+msgstr "イベントの詳細の欄"
+
+#: build/blocks/event-field/block.json
+msgctxt "block description"
+msgid "Show one part of the event's details, such as its dates or venue."
+msgstr "日時や会場など、イベントの詳細の 1 つの欄を出します。"
+
+#: build/blocks/event-field/block.json
+msgctxt "block keyword"
+msgid "date"
+msgstr "日時"
+
+#: build/blocks/event-field/block.json
+msgctxt "block keyword"
+msgid "venue"
+msgstr "会場"
+
+#: build/blocks/event-field/block.json
+msgctxt "block keyword"
+msgid "map"
+msgstr "地図"
+
+#: includes/class-event-permalink.php:88
+msgid "Pages or posts on your site already use this URL. Choose another URL prefix."
+msgstr "サイトの固定ページや投稿がこの URL を使っています。別の接頭辞を選んでください。"
+
+#: includes/class-connection-admin.php:83
+msgid "The EventWatch API key was removed."
+msgstr "EventWatch の API キーを削除しました。"
+
+#: includes/class-connection-admin.php:99
+msgid "The new URL was saved, and sending to EventWatch has resumed."
+msgstr "新しい URL を保存し、EventWatch への送信を再開しました。"
+
+#: includes/class-connection-admin.php:119
+msgid "This site is now treated as a separate site. Its saved API key was removed. To send events from this site, enter a key."
+msgstr "このサイトを別のサイトとして扱います。保存していた API キーは削除しました。このサイトからイベントを送るときは、キーを入れてください。"
+
+#. translators: %s: organizer name on EventWatch.
+#: includes/class-connection-admin.php:239
+#, php-format
+msgid "Connected to EventWatch (%s)"
+msgstr "EventWatch とつながっています（%s）"
+
+#: includes/class-connection-admin.php:251
+msgid "EventWatch doesn’t allow this API key to be used for this site. Please contact EventWatch."
+msgstr "この API キーは、このサイトでの利用が許可されていません。EventWatch に問い合わせてください。"
+
+#: includes/class-connection-admin.php:253
+msgid "Couldn’t confirm the connection to EventWatch. Wait a moment, then try again. Your site and events aren’t affected."
+msgstr "EventWatch との接続を確かめられませんでした。少し待ってから、やり直してください。サイトとイベントに影響はありません。"
+
+#: includes/class-connection-admin.php:256
+msgid "Not checked yet. Use “Check connection” to confirm that this key works."
+msgstr "まだ確かめていません。「接続を確かめる」で、このキーが使えることを確かめてください。"
+
+#: includes/class-connection-admin.php:298
+msgid "Sorry, you are not allowed to manage options for this site."
+msgstr "このサイトの設定を変更する権限がありません。"
+
+#: includes/class-connection-admin.php:342
+msgid "To list these events on EventWatch, enter an EventWatch API key. Your site works without one."
+msgstr "これらのイベントを EventWatch に掲載するには、EventWatch の API キーを入れてください。キーがなくてもサイトは動きます。"
+
+#: includes/class-connection-admin.php:348
+msgid "Don’t show this again"
+msgstr "今後は表示しない"
+
+#: includes/class-connection-admin.php:360
+msgid "Sending to EventWatch is stopped because this site’s URL has changed."
+msgstr "サイトの URL が変わったので、EventWatch への送信を止めています。"
+
+#. translators: 1: site URL when it was last confirmed, 2: current site URL.
+#: includes/class-connection-admin.php:364
+#, php-format
+msgid "Saved URL: %1$s. Current URL: %2$s. Nothing is sent until you choose, so a copy of your site can’t change your live listings."
+msgstr "記録している URL: %1$s。今の URL: %2$s。選ぶまで何も送らないので、サイトの複製から掲載中の投稿が書き換わることはありません。"
+
+#: includes/class-connection-admin.php:381
+msgid "If this is a copy, it becomes a separate site. Its saved API key is removed, and you enter a key again only if this copy should send events."
+msgstr "複製なら、別のサイトとして扱います。保存していた API キーは削除します。この複製からイベントを送るときだけ、キーを入れ直してください。"
+
+#: includes/class-connection-admin.php:383
+msgid "If the site moved, sending continues as the same site."
+msgstr "移転なら、同じサイトとして送信を続けます。"
+
+#: includes/class-connection-admin.php:385
+msgid "This is a copy"
+msgstr "複製です"
+
+#: includes/class-connection-admin.php:387
+msgid "The site moved"
+msgstr "移転しました"
+
+#: includes/class-connection-admin.php:400
+msgid "Open EventWatch settings"
+msgstr "EventWatch の設定を開く"
+
+#: includes/class-settings.php:181
+msgid "That doesn’t look like an EventWatch API key. Keys start with “ewk_” and have 47 characters. Copy the whole key and try again."
+msgstr "EventWatch の API キーの形ではありません。キーは「ewk_」で始まる 47 字です。全体をコピーして、やり直してください。"
+
+#: includes/class-settings.php:193
+msgid "EventWatch Settings"
+msgstr "EventWatch の設定"
+
+#: includes/class-settings.php:202
+msgid "EventWatch connection"
+msgstr "EventWatch との接続"
+
+#: includes/class-settings.php:205
+msgid "EventWatch API key"
+msgstr "EventWatch の API キー"
+
+#: includes/class-settings.php:213
+msgid "Sending to EventWatch"
+msgstr "EventWatch への送信"
+
+#: includes/class-settings.php:246
+msgid "Removing the plugin"
+msgstr "プラグインの削除"
+
+#: includes/class-settings.php:294
+msgid "Settings that connect this site to EventWatch."
+msgstr "このサイトと EventWatch をつなぐための設定です。"
+
+#: includes/class-settings.php:342
+msgid "Check connection"
+msgstr "接続を確かめる"
+
+#: includes/class-settings.php:348
+msgid "Change key"
+msgstr "キーを替える"
+
+#: includes/class-settings.php:350
+msgid "New key. Enter it, then save your changes."
+msgstr "新しいキー。入れてから、変更を保存してください。"
+
+#: includes/class-settings.php:352
+msgid "Remove key"
+msgstr "キーを削除"
+
+#: includes/class-settings.php:362
+msgid "This key is set in wp-config.php, so it can’t be changed here."
+msgstr "このキーは wp-config.php で設定されているので、ここでは変更できません。"
+
+#: includes/class-settings.php:380
+msgid "To list your events on EventWatch, you need an EventWatch account and an API key. Your site works without them: events stay on your site and nothing is sent."
+msgstr "イベントを EventWatch に掲載するには、EventWatch のアカウントと API キーが必要です。なくてもサイトは動きます。イベントはサイトの中だけに置かれ、何も送りません。"
+
+#: includes/class-settings.php:385
+msgid "Issue an API key on EventWatch"
+msgstr "EventWatch で API キーを発行する"
+
+#: includes/class-settings.php:408
+msgid "A key saved here is also included in database backups and copies of your site. We recommend setting it in wp-config.php instead:"
+msgstr "ここに保存したキーは、データベースのバックアップやサイトの複製にも含まれます。wp-config.php での設定をおすすめします:"
+
+#: includes/class-settings.php:415
+msgid "On a multisite network, the constant applies to every site. To use a different key for each site, save the key on each site’s settings page."
+msgstr "マルチサイトでは、定数はすべてのサイトに効きます。サイトごとに別のキーを使うときは、各サイトの設定画面でキーを保存してください。"
+
+#: includes/class-settings.php:466
+msgid "Open Site connection on EventWatch"
+msgstr "EventWatch の「サイトとの連携」を開く"
+
+#: includes/class-settings.php:468
+#: includes/class-sync-rest.php:222
+msgid "Contact EventWatch"
+msgstr "EventWatch に問い合わせる"
+
+#. translators: %s: date and time, or "Not yet".
+#: includes/class-settings.php:494
+#, php-format
+msgid "Last successful send: %s"
+msgstr "最後に送信に成功した日時: %s"
+
+#: includes/class-settings.php:495
+msgid "Not yet"
+msgstr "まだありません"
+
+#. translators: %d: number of events.
+#: includes/class-settings.php:504
+#, php-format
+msgid "Waiting to send: %d event"
+msgid_plural "Waiting to send: %d events"
+msgstr[0] "送信待ち: %d 件"
+
+#. translators: %d: number of events.
+#: includes/class-settings.php:543
+#, php-format
+msgid "Published but not sent yet: %d event"
+msgid_plural "Published but not sent yet: %d events"
+msgstr[0] "公開中でまだ送っていないイベント: %d 件"
+
+#: includes/class-settings.php:552
+msgid "Send all to EventWatch"
+msgstr "EventWatch へまとめて送る"
+
+#: includes/class-settings.php:556
+msgid "Each event goes to review on EventWatch. Events are sent a few dozen at a time with WP-Cron, so this can take a while. Events set not to send, events that have ended, and events missing required details aren’t included."
+msgstr "どのイベントも EventWatch の審査に並びます。WP-Cron で数十件ずつ送るので、時間がかかることがあります。「送らない」にしたイベント、終了したイベント、必要な項目が足りないイベントは含みません。"
+
+#: includes/class-connection-admin.php:137
+msgid "Events can’t be sent right now. Check the connection status on this page."
+msgstr "いまは送れません。この画面の接続の状態を確かめてください。"
+
+#. translators: %d: number of events.
+#: includes/class-connection-admin.php:147
+#, php-format
+msgid "%d event is waiting to be sent to EventWatch."
+msgid_plural "%d events are waiting to be sent to EventWatch."
+msgstr[0] "%d 件を EventWatch への送信待ちにしました。"
+
+#: includes/class-connection-admin.php:153
+msgid "There are no events to send."
+msgstr "送るイベントはありません。"
+
+#: includes/class-settings.php:514
+msgid "DISABLE_WP_CRON is on, so WP-Cron doesn’t run on its own. If your server’s cron doesn’t run it, failed sends aren’t retried."
+msgstr "DISABLE_WP_CRON が有効なので、WP-Cron は自動では動きません。サーバーの cron から動かしていないと、失敗した送信を送り直しません。"
+
+#: includes/class-settings.php:515
+msgid "Retries use WP-Cron, which only runs when someone visits your site. To retry on time, run it from your server’s cron."
+msgstr "送り直しには WP-Cron を使います。WP-Cron はサイトへのアクセスがあるときだけ動きます。時間どおりに送り直すには、サーバーの cron から動かしてください。"
+
+#: includes/class-settings.php:518
+msgid "How to run WP-Cron from your server"
+msgstr "サーバーから WP-Cron を動かす方法"
+
+#: includes/class-settings.php:570
+msgid "Delete all events when the plugin is deleted"
+msgstr "プラグインを削除するときに、イベントもすべて削除する"
+
+#: includes/class-settings.php:574
+msgid "Off by default, so your events stay in the database. If you turn this on, deleting the plugin permanently removes the events on this site, and you can’t restore them."
+msgstr "既定はオフで、イベントはデータベースに残ります。オンにすると、プラグインの削除でこのサイトのイベントを完全に削除し、元に戻せません。"
+
+#: includes/class-connection-admin.php:118
+msgid "This site is now treated as a separate site. It keeps using the API key set in wp-config.php."
+msgstr "このサイトを別のサイトとして扱います。wp-config.php で設定した API キーは使い続けます。"
+
+#: includes/class-connection-admin.php:380
+msgid "If this is a copy, it becomes a separate site. The API key set in wp-config.php can’t be removed here, so this copy keeps sending events with that key. Remove it from wp-config.php first if this copy shouldn’t send events."
+msgstr "複製なら、別のサイトとして扱います。wp-config.php で設定した API キーはここでは削除できないので、この複製はそのキーでイベントを送り続けます。この複製から送らないときは、先に wp-config.php から削除してください。"
+
+#: includes/class-settings.php:431
+msgid "By sending events with this key, you agree to the EventWatch Terms of Service and Posting Guidelines."
+msgstr "このキーでイベントを送ると、EventWatch の利用規約と投稿ガイドラインに同意したものとみなします。"
+
+#: includes/class-settings.php:432
+msgid "By saving a key, you agree to the EventWatch Terms of Service and Posting Guidelines."
+msgstr "キーを保存すると、EventWatch の利用規約と投稿ガイドラインに同意したものとみなします。"
+
+#: includes/class-settings.php:435
+msgid "Terms of Service"
+msgstr "利用規約"
+
+#: includes/class-settings.php:437
+msgid "Posting Guidelines"
+msgstr "投稿ガイドライン"
+
+#: includes/class-sync-rest.php:168
+msgid "Reason"
+msgstr "理由"
+
+#: includes/class-sync-rest.php:173
+msgid "Next retry"
+msgstr "次に送り直す時刻"
+
+#: includes/class-sync-rest.php:179
+msgid "Reason from EventWatch"
+msgstr "EventWatch からの理由"
+
+#: includes/class-sync-rest.php:186
+msgid "Last sent"
+msgstr "最後に送った日時"
+
+#: includes/class-sync-rest.php:426
+msgid "Not sent"
+msgstr "未送信"
+
+#: includes/class-sync-rest.php:426
+msgid "This post hasn’t been sent to EventWatch yet. It will be sent automatically when you publish."
+msgstr "まだ EventWatch に送っていません。投稿を公開すると、自動で送ります。"
+
+#: includes/class-sync-rest.php:427
+msgid "Waiting to send"
+msgstr "送信待ち"
+
+#: includes/class-sync-rest.php:427
+msgid "This post will be sent to EventWatch shortly, usually within a few minutes."
+msgstr "まもなく EventWatch に送ります。ふつうは数分で終わります。"
+
+#: includes/class-sync-rest.php:428
+msgid "Under review"
+msgstr "掲載の確認中"
+
+#: includes/class-sync-rest.php:428
+msgid "EventWatch is checking the details. Once it’s listed, you’ll see it here."
+msgstr "EventWatch で内容を確かめています。掲載されると、ここに表示します。"
+
+#: includes/class-sync-rest.php:429
+msgid "Listed"
+msgstr "掲載中"
+
+#: includes/class-sync-rest.php:429
+msgid "This post is listed on EventWatch. Updates to the post are reflected there too."
+msgstr "EventWatch に掲載されています。投稿を更新すると、EventWatch にも反映します。"
+
+#: includes/class-sync-rest.php:430
+msgid "Changes requested"
+msgstr "修正のお願いがあります"
+
+#: includes/class-sync-rest.php:430
+msgid "EventWatch has asked for changes. Fix the post and update it to send it again."
+msgstr "EventWatch から修正のお願いが届いています。直して投稿を更新すると、もう一度送ります。"
+
+#: includes/class-sync-rest.php:431
+msgid "Listing paused"
+msgstr "掲載を止めています"
+
+#: includes/class-sync-rest.php:431
+msgid "EventWatch has paused this listing. It stays published on your site."
+msgstr "EventWatch での掲載を止めています。サイトでの公開はそのまま続きます。"
+
+#: includes/class-sync-rest.php:432
+msgid "Withdrawn from EventWatch"
+msgstr "公開を取り下げています"
+
+#: includes/class-sync-rest.php:432
+msgid "This post isn’t public on EventWatch because it isn’t published on your site. Publish it to list it again."
+msgstr "サイトで公開していないので、EventWatch でも公開していません。公開すると、もう一度掲載します。"
+
+#: includes/class-sync-rest.php:433
+msgid "Couldn’t send"
+msgstr "送信に失敗"
+
+#: includes/class-sync-rest.php:433
+msgid "This post couldn’t be sent to EventWatch."
+msgstr "EventWatch に送れませんでした。"
+
+#: includes/class-sync-rest.php:434
+msgid "Not sending to EventWatch"
+msgstr "EventWatch に送らない"
+
+#: includes/class-sync-rest.php:434
+msgid "This post won’t be sent to EventWatch. Turn sending on, and it will be sent the next time you update the post."
+msgstr "この投稿は EventWatch に送りません。送るように切り替えると、次に投稿を更新したときに送ります。"
+
+#: includes/class-sync-rest.php:458
+msgid "No EventWatch API key is set. Enter a key in Settings › EventWatch, and sending resumes."
+msgstr "EventWatch の API キーがありません。設定 › EventWatch でキーを入れると、送信を再開します。"
+
+#: includes/class-sync-rest.php:460
+msgid "This site’s URL has changed, so sending is stopped. Choose whether this site is a copy or has moved in Settings › EventWatch."
+msgstr "サイトの URL が変わったので、送信を止めています。設定 › EventWatch で、複製か移転かを選んでください。"
+
+#: includes/class-sync-rest.php:463
+msgid "Couldn’t reach EventWatch. Your site isn’t affected. Sending is retried automatically."
+msgstr "EventWatch とつながりませんでした。サイトに影響はありません。自動で送り直します。"
+
+#: includes/class-sync-rest.php:467
+msgid "This event was deleted on EventWatch, so it can’t be sent again. Contact EventWatch if you think this is a mistake."
+msgstr "このイベントは EventWatch で削除されているので、もう一度送ることはできません。誤りだと思うときは EventWatch に問い合わせてください。"
+
+#: includes/class-sync-rest.php:471
+msgid "EventWatch already has another listing with this official page. If it’s the same event, contact EventWatch. Otherwise, enter a separate official page and update the post."
+msgstr "同じ公式ページの掲載が EventWatch に既にあります。同じイベントなら EventWatch に問い合わせてください。別のイベントなら、別の公式ページを入れて投稿を更新してください。"
+
+#: includes/class-sync-rest.php:474
+msgid "EventWatch didn’t accept the details of this event. Check the event details and update the post."
+msgstr "EventWatch がこのイベントの内容を受け付けませんでした。イベントの情報を確かめて、投稿を更新してください。"
+
+#: includes/class-sync-rest.php:489
+msgid "No EventWatch category is selected."
+msgstr "EventWatch のカテゴリが選ばれていません。"
+
+#: includes/class-sync-rest.php:490
+msgid "Choose a category"
+msgstr "カテゴリを選ぶ"
+
+#: includes/class-sync-rest.php:494
+msgid "No prefecture is selected. EventWatch needs one unless the event is held online."
+msgstr "都道府県が選ばれていません。オンライン開催でなければ、EventWatch に送るときに必要です。"
+
+#: includes/class-sync-rest.php:495
+msgid "Choose a prefecture"
+msgstr "都道府県を選ぶ"
+
+#: includes/class-sync-rest.php:499
+msgid "This event has no dates. Add at least one date."
+msgstr "日程がありません。日程を 1 つ以上足してください。"
+
+#: includes/class-sync-rest.php:530
+msgid "This event has no title. Add a title."
+msgstr "タイトルがありません。タイトルを入れてください。"
+
+#. translators: %s: the character limit.
+#: includes/class-sync-rest.php:535
+#, php-format
+msgid "The title is too long. EventWatch accepts up to %s characters. Shorten the title."
+msgstr "タイトルが長すぎます。EventWatch に送れるのは %s 字までです。タイトルを短くしてください。"
+
+#. translators: 1: the length of the content, 2: the character limit.
+#: includes/class-sync-rest.php:542
+#, php-format
+msgid "The content has %1$s characters. EventWatch accepts up to %2$s characters. Shorten the content."
+msgstr "本文が %1$s 字あります。EventWatch に送れるのは %2$s 字までです。本文を短くしてください。"
+
+#: build/index.js:7
+msgid "Choose an EventWatch category."
+msgstr "EventWatch のカテゴリを選んでください。"
+
+#: build/index.js:8
+msgid "Can’t send to EventWatch"
+msgstr "EventWatch に送れません"
+
+#: build/index.js:8
+msgid "Fix the points below, and the post is sent when you update it. Publishing on your site isn’t affected."
+msgstr "次の点を直すと、投稿を更新したときに送ります。サイトでの公開には影響しません。"
+
+#: build/index.js:8
+msgid "Retry now"
+msgstr "今すぐ送り直す"
+
+#: build/index.js:8
+msgid "Send this post to EventWatch"
+msgstr "この投稿を EventWatch に送る"
+
+#: build/index.js:7
+msgid "Choose a prefecture."
+msgstr "都道府県を選んでください。"
+
+#: build/index.js:8
+msgid "This post wasn’t sent to EventWatch. Open the EventWatch panel to see why."
+msgstr "この投稿は EventWatch に送られていません。理由は EventWatch のパネルで確かめてください。"
+
+#. translators: %s: the character limit.
+#: includes/class-sync-rest.php:504
+#, php-format
+msgid "The notes on dates are too long. EventWatch accepts up to %s characters, and counts emoji as two. Shorten the notes."
+msgstr "日程の補足が長すぎます。EventWatch に送れるのは %s 字までで、絵文字は 2 字と数えます。補足を短くしてください。"
+
+#: includes/class-sync-rest.php:274
+#: includes/class-sync-rest.php:507
+msgid "Edit the notes"
+msgstr "補足を直す"
+
+#: includes/class-sync-rest.php:511
+msgid "Only one of the venue name and address is entered. Enter both, or leave both empty."
+msgstr "会場名と住所の片方だけが入っています。両方を入れるか、両方を空にしてください。"
+
+#: includes/class-sync-rest.php:275
+#: includes/class-sync-rest.php:276
+#: includes/class-sync-rest.php:512
+#: includes/class-sync-rest.php:517
+msgid "Edit the venue"
+msgstr "会場を直す"
+
+#: includes/class-sync-rest.php:516
+msgid "The venue name or address is too long for EventWatch, which counts emoji as two characters. Shorten it."
+msgstr "会場名か住所が、EventWatch に送れる長さを超えています。絵文字は 2 字と数えます。短くしてください。"
+
+#. translators: %s: the character limit.
+#: includes/class-sync-rest.php:523
+#, php-format
+msgid "The official page URL is too long. EventWatch accepts up to %s characters. Enter a shorter separate official page."
+msgstr "公式ページの URL が長すぎます。EventWatch に送れるのは %s 字までです。短い URL を別の公式ページに入れてください。"
+
+#: includes/class-sync-rest.php:277
+#: includes/class-sync-rest.php:526
+msgid "Edit the official page"
+msgstr "公式ページを直す"
+
+#: includes/class-sync-rest.php:194
+msgid "This post hasn’t been sent to EventWatch yet. It will be sent the next time you update it."
+msgstr "まだ EventWatch に送っていません。次に投稿を更新すると送ります。"
+
+#: includes/class-sync-rest.php:216
+msgid "View on EventWatch"
+msgstr "EventWatch で見る"
+
+#: includes/class-sync-rest.php:271
+msgid "EventWatch didn’t accept the title. Check it and update the post."
+msgstr "EventWatch がタイトルを受け付けませんでした。確かめて、投稿を更新してください。"
+
+#: includes/class-sync-rest.php:272
+msgid "EventWatch didn’t accept the content. Check it and update the post."
+msgstr "EventWatch が本文を受け付けませんでした。確かめて、投稿を更新してください。"
+
+#: includes/class-sync-rest.php:273
+msgid "EventWatch didn’t accept the dates. Check them and update the post."
+msgstr "EventWatch が日程を受け付けませんでした。確かめて、投稿を更新してください。"
+
+#: includes/class-sync-rest.php:274
+msgid "EventWatch didn’t accept the notes on dates. Check them and update the post."
+msgstr "EventWatch が日程の補足を受け付けませんでした。確かめて、投稿を更新してください。"
+
+#: includes/class-sync-rest.php:275
+msgid "EventWatch didn’t accept the venue name. Check it and update the post."
+msgstr "EventWatch が会場名を受け付けませんでした。確かめて、投稿を更新してください。"
+
+#: includes/class-sync-rest.php:276
+msgid "EventWatch didn’t accept the venue address. Check it and update the post."
+msgstr "EventWatch が会場の住所を受け付けませんでした。確かめて、投稿を更新してください。"
+
+#: includes/class-sync-rest.php:277
+msgid "EventWatch didn’t accept the official page URL. Check it and update the post."
+msgstr "EventWatch が公式ページの URL を受け付けませんでした。確かめて、投稿を更新してください。"
+
+#: build/index.js:7
+msgid "EventWatch didn’t accept this. Check it and update the post."
+msgstr "EventWatch がこの内容を受け付けませんでした。確かめて、投稿を更新してください。"
+
+#: build/index.js:8
+msgid "EventWatch didn’t accept these details"
+msgstr "EventWatch が受け付けませんでした"
+
+#: includes/class-sync-rest.php:241
+msgid "EventWatch accepts JPEG, PNG, and WebP images. Choose an image in one of these formats."
+msgstr "EventWatch が受け付ける画像は JPEG・PNG・WebP です。これらの形式の画像を選んでください。"
+
+#: includes/class-sync-rest.php:242
+msgid "The image is over EventWatch’s limit of 10 MB. Choose a smaller image."
+msgstr "画像が EventWatch の上限の 10 MB を超えています。小さい画像を選んでください。"
+
+#: includes/class-sync-rest.php:243
+msgid "The image file couldn’t be read on this site. Choose the image again, or choose another one."
+msgstr "画像のファイルをこのサイトで読み込めませんでした。画像を選び直すか、別の画像を選んでください。"
+
+#: includes/class-sync-rest.php:244
+msgid "EventWatch didn’t accept the image. Choose another one."
+msgstr "EventWatch が画像を受け付けませんでした。別の画像を選んでください。"
+
+#: includes/class-sync-rest.php:245
+msgid "Couldn’t upload the image to EventWatch. This is retried automatically about once an hour."
+msgstr "画像を EventWatch へ上げられませんでした。1 時間に 1 回ほど、自動で送り直します。"
+
+#: build/index.js:8
+msgid "The featured image wasn’t sent"
+msgstr "アイキャッチ画像を送れませんでした"
+
+#: build/index.js:8
+msgid "The other details aren’t affected. If EventWatch already has an image for this event, it stays."
+msgstr "ほかの内容には影響しません。EventWatch にこのイベントの画像があれば、そのまま残ります。"
+
+#: includes/class-event-import.php:299
+msgid "This post can’t be imported any more. It may have been deleted or imported from another site."
+msgstr "この投稿はもう取り込めません。削除されたか、別のサイトに取り込まれた可能性があります。"
+
+#: includes/class-event-import.php:309
+msgid "The images couldn’t be loaded from EventWatch. Wait a moment, then try again."
+msgstr "画像を EventWatch から読み込めませんでした。少し待ってから、やり直してください。"
+
+#: includes/class-event-import.php:314
+msgid "The post couldn’t be created on this site. Try again."
+msgstr "このサイトに投稿を作れませんでした。やり直してください。"
+
+#: includes/class-event-import.php:622
+msgid "This API key can’t import posts. Issue a new key with EventWatch, then set it in Settings › EventWatch."
+msgstr "この API キーでは投稿を取り込めません。EventWatch で新しいキーを発行し、「設定 › EventWatch」で設定してください。"
+
+#: includes/class-event-import.php:624
+msgid "The site URL has changed. Confirm whether this is a copy in Settings › EventWatch, then try again."
+msgstr "サイトの URL が変わっています。「設定 › EventWatch」で複製かどうかを確かめてから、やり直してください。"
+
+#: includes/class-event-import.php:627
+msgid "The API key was rejected. Check it in Settings › EventWatch, then try again."
+msgstr "API キーが受け付けられませんでした。「設定 › EventWatch」で確かめてから、やり直してください。"
+
+#: includes/class-event-import.php:641
+msgid "Another site has already imported this post. Delete this draft if you don’t need it."
+msgstr "この投稿は別のサイトに取り込まれています。この下書きが要らなければ削除してください。"
+
+#: includes/class-event-import.php:644
+msgid "This draft was already sent to EventWatch as a separate post. Delete one of the two posts on EventWatch, then try again."
+msgstr "この下書きは、別の投稿として EventWatch に送られています。EventWatch でどちらかの投稿を削除してから、やり直してください。"
+
+#: includes/class-event-import.php:647
+msgid "This post is no longer on EventWatch. Delete this draft if you don’t need it."
+msgstr "この投稿は EventWatch にもうありません。この下書きが要らなければ削除してください。"
+
+#: includes/class-event-import.php:650
+msgid "EventWatch didn’t respond. Wait a moment, then try again."
+msgstr "EventWatch から応答がありませんでした。少し待ってから、やり直してください。"
+
+#: includes/class-event-import.php:653
+msgid "EventWatch rejected this request. Try again later."
+msgstr "EventWatch に断られました。時間をおいて、やり直してください。"
+
+#: includes/class-import-admin.php:58
+#: includes/class-import-admin.php:59
+msgid "Import from EventWatch"
+msgstr "EventWatch から取り込む"
+
+#: includes/class-import-admin.php:130
+msgid "Importing needs JavaScript. Turn it on, then reload this page."
+msgstr "取り込みには JavaScript が必要です。有効にしてから、このページを読み直してください。"
+
+#: includes/class-import-admin.php:162
+msgid "The list couldn’t be loaded from EventWatch. Wait a moment, then reload this page."
+msgstr "EventWatch から一覧を読み込めませんでした。少し待ってから、このページを読み直してください。"
+
+#: includes/class-import-admin.php:244
+#: build/import-page.js:5
+msgid "The list couldn’t be loaded from EventWatch. Wait a moment, then try again."
+msgstr "EventWatch から一覧を読み込めませんでした。少し待ってから、やり直してください。"
+
+#: includes/class-import-list-table.php:61
+msgid "Event name"
+msgstr "イベント名"
+
+#: includes/class-import-list-table.php:63
+msgid "Timing"
+msgstr "開催"
+
+#: includes/class-import-list-table.php:64
+msgid "EventWatch status"
+msgstr "EventWatch の状態"
+
+#. translators: %s: the event name.
+#: includes/class-import-list-table.php:101
+#, php-format
+msgid "Select “%s”"
+msgstr "「%s」を選ぶ"
+
+#: includes/class-import-list-table.php:134
+msgid "Ended"
+msgstr "終了"
+
+#: includes/class-import-list-table.php:134
+msgid "Upcoming"
+msgstr "開催予定"
+
+#: includes/class-import-list-table.php:173
+#: build/import-page.js:2
+#: build/import-page.js:4
+msgid "Edit post"
+msgstr "投稿を編集"
+
+#: includes/class-import-list-table.php:188
+msgid "Import selected"
+msgstr "選んだ投稿を取り込む"
+
+#: includes/class-import-list-table.php:189
+#: build/import-page.js:2
+msgid "Select posts to import"
+msgstr "取り込む投稿を選んでください"
+
+#: includes/class-sync-rest.php:407
+msgid "Draft"
+msgstr "下書き"
+
+#: includes/class-sync-rest.php:409
+msgid "Private"
+msgstr "非公開"
+
+#. translators: %d: the number of posts selected.
+#: build/import-page.js:2
+#, js-format
+msgid "%d selected"
+msgid_plural "%d selected"
+msgstr[0] "%d 件を選んでいます"
+
+#: build/import-page.js:2
+msgid "Imported"
+msgstr "取り込み済み"
+
+#: build/import-page.js:2
+msgid "Importing"
+msgstr "取り込んでいます"
+
+#: build/import-page.js:2
+#: build/import-page.js:3
+msgid "Waiting"
+msgstr "待っています"
+
+#: build/import-page.js:2
+msgid "Couldn’t import"
+msgstr "取り込めませんでした"
+
+#: build/import-page.js:2
+msgid "Stopped"
+msgstr "止めました"
+
+#: build/import-page.js:2
+msgid "Importing events"
+msgstr "イベントを取り込んでいます"
+
+#. translators: 1: posts finished, 2: posts selected.
+#: build/import-page.js:3
+#, js-format
+msgid "%1$d of %2$d done. Keep this page open until it finishes."
+msgstr "%2$d 件のうち %1$d 件が終わりました。終わるまで、このページを開いたままにしてください。"
+
+#: build/import-page.js:3
+msgid "Stop"
+msgstr "止める"
+
+#. translators: %d: the number of posts imported.
+#: build/import-page.js:4
+#, js-format
+msgid "%d post imported."
+msgid_plural "%d posts imported."
+msgstr[0] "%d 件を取り込みました。"
+
+#: build/import-page.js:4
+msgid "Posts listed on EventWatch were published; others were saved as drafts. Check them over."
+msgstr "EventWatch で掲載中だった投稿は公開、それ以外は下書きにしました。内容を確かめてください。"
+
+#. translators: %d: the number of posts not imported.
+#: build/import-page.js:5
+#, js-format
+msgid "%d post couldn’t be imported."
+msgid_plural "%d posts couldn’t be imported."
+msgstr[0] "%d 件は取り込めませんでした。"
+
+#: build/import-page.js:5
+msgid "The import didn’t finish. Wait a moment, then try again."
+msgstr "取り込みが終わりませんでした。少し待ってから、やり直してください。"
+
+#: build/import-page.js:5
+msgid "Edit draft"
+msgstr "下書きを編集"
+
+#: build/import-page.js:5
+msgid "Try again"
+msgstr "やり直す"
+
+#: build/import-page.js:5
+msgid "This draft isn’t connected to EventWatch yet."
+msgstr "この下書きは、まだ EventWatch に結び付いていません。"
+
+#: build/import-page.js:2
+msgid "Import finished"
+msgstr "取り込みました"
+
+#: includes/class-settings.php:354
+msgid "If this site has already sent events with the old key, revoke the old key on EventWatch first. Until it’s revoked, EventWatch doesn’t accept changes from the new key."
+msgstr "古いキーでイベントを送ったことがあるサイトでは、先に EventWatch で古いキーを失効してください。失効するまで、新しいキーからの変更を EventWatch は受け付けません。"
+
+#: includes/class-privacy.php:64
+msgid "Suggested text:"
+msgstr "提案テキスト:"
+
+#. translators: %s: URL of the EventWatch privacy policy.
+#: includes/class-privacy.php:71
+#, php-format
+msgid "This site lists its events on EventWatch. When we publish an event, our server sends it to EventWatch: its title, content, dates, venue, and other details, its featured image, and the addresses of this site and its admin area. No information about visitors to this site is sent. EventWatch's privacy policy: %s"
+msgstr "このサイトは、イベントを EventWatch に掲載しています。イベントを公開すると、このサイトのサーバーから EventWatch へ、そのイベントのタイトル・本文・日時・会場などの内容、アイキャッチ画像、このサイトと管理画面のアドレスを送ります。このサイトの訪問者の情報は送りません。EventWatch のプライバシーポリシー: %s"
+
+#. translators: %s: URL of the Google privacy policy.
+#: includes/class-privacy.php:80
+#, php-format
+msgid "Event pages show a Google map of the venue. When you open an event page, your browser connects to Google, and Google may collect information such as your IP address. Google's privacy policy: %s"
+msgstr "イベントのページには、会場の Google マップを表示しています。イベントのページを開くと、お使いのブラウザが Google に接続し、Google が IP アドレスなどの情報を取得することがあります。Google のプライバシーポリシー: %s"
+
+#: includes/class-privacy.php:63
+msgid "EventWatch Events does not set cookies and does not collect information about visitors. It connects to outside services only after an administrator sets them up. The suggested text below follows your current settings. If you change the EventWatch or Google Maps settings, review your policy again."
+msgstr "EventWatch Events は Cookie を使わず、訪問者の情報を集めません。外部のサービスに接続するのは、管理者が設定したときだけです。下の文は、いまの設定に合わせてあります。EventWatch や Google マップの設定を変えたら、ポリシーを見直してください。"
+
+#: includes/class-privacy.php:85
+msgid "Event pages link to maps, calendars, and social media, and events listed on EventWatch link to EventWatch. Your browser connects to these services only when you follow a link."
+msgstr "イベントのページには、地図・カレンダー・SNS へのリンクがあり、EventWatch に掲載中のイベントには EventWatch へのリンクもあります。お使いのブラウザがこれらのサービスに接続するのは、リンクを開いたときだけです。"
+
+#: includes/class-settings.php:316
+msgid "How to connect your site to EventWatch"
+msgstr "サイトを EventWatch につなぐ手順"
+
+#: includes/class-connection-admin.php:242
+msgid "EventWatch rejected this API key. It may have been revoked, or the person who issued it may have left your organizer or stopped being an admin. Ask an admin of your organizer to issue a new key under Organizer settings › Site connection, then update it in wp-config.php."
+msgstr "EventWatch がこの API キーを受け付けませんでした。失効したか、発行した人が主催者から抜けた、または管理者でなくなった可能性があります。主催者の管理者に「主催者の設定 › サイトとの連携」で発行し直してもらい、wp-config.php を更新してください。"
+
+#: includes/class-connection-admin.php:244
+msgid "EventWatch rejected this API key. It may have been revoked, or the person who issued it may have left your organizer or stopped being an admin. Ask an admin of your organizer to issue a new key under Organizer settings › Site connection, then enter it here."
+msgstr "EventWatch がこの API キーを受け付けませんでした。失効したか、発行した人が主催者から抜けた、または管理者でなくなった可能性があります。主催者の管理者に「主催者の設定 › サイトとの連携」で発行し直してもらい、ここに入れてください。"
+
+#: includes/class-connection-admin.php:246
+msgid "Your organizer is suspended on EventWatch, so nothing can be sent for now. This isn’t a problem with your API key, so you don’t need to change it. Please contact EventWatch."
+msgstr "EventWatch で主催者が停止されているため、いまは送信できません。API キーの問題ではないので、キーを替える必要はありません。EventWatch に問い合わせてください。"
+
+#: includes/class-connection-admin.php:249
+msgid "This site is still connected to EventWatch with another API key that hasn’t been revoked, so EventWatch doesn’t accept changes from this key. Revoke the old key under Organizer settings › Site connection on EventWatch, then use “Check connection”, and sending resumes."
+msgstr "このサイトは、失効していない別の API キーで EventWatch とつながっているため、このキーからの変更を EventWatch が受け付けません。EventWatch の「主催者の設定 › サイトとの連携」で古いキーを失効してから「接続を確かめる」を押すと、送信が再開します。"
+
+#: includes/class-event-import.php:617
+msgid "Your EventWatch organizer is suspended. Contact EventWatch support."
+msgstr "EventWatch の主催者が停止されています。EventWatch にお問い合わせください。"
+
+#: includes/class-event-import.php:620
+msgid "This site is still connected to EventWatch with another API key that hasn’t been revoked. Revoke the old key under Organizer settings › Site connection on EventWatch, then try again."
+msgstr "このサイトは、失効していない別の API キーで EventWatch とつながっています。EventWatch の「主催者の設定 › サイトとの連携」で古いキーを失効してから、もう一度お試しください。"
+
+#: includes/class-import-admin.php:116
+msgid "Import posts your organizer created on EventWatch as WordPress posts. Posts listed on EventWatch are imported as published; all others as drafts."
+msgstr "EventWatch の Web で作った、この主催者の投稿を WordPress の投稿として取り込みます。EventWatch で掲載中の投稿は公開、それ以外は下書きとして取り込みます。"
+
+#: includes/class-import-list-table.php:75
+msgid "There are no posts to import. Posts your organizer creates on EventWatch will appear here."
+msgstr "取り込める投稿はありません。EventWatch でこの主催者が作った投稿が、ここに出ます。"
+
+#: includes/class-settings.php:399
+msgid "The key you issued in EventWatch under Organizer settings › Site connection. Saved keys are hidden."
+msgstr "EventWatch の「主催者の設定 › サイトとの連携」で発行したキーです。保存したキーは伏せて表示します。"
+
+#: includes/class-sync-rest.php:246
+msgid "Your organizer has reached EventWatch’s limit of images for today. This is retried automatically about once an hour."
+msgstr "主催者で上げられる今日の画像の上限に達しました。1 時間に 1 回ほど、自動で送り直します。"
